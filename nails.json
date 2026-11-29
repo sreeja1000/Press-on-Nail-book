@@ -1,1 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Water Lilies",
+    "date": "2026-03-30",
+    "shape": "Stiletto",
+    "length": "Long",
+    "colors": ["#3f9a6a", "#7fa6d8", "#e9a6c4"],
+    "products": "Blue-green pond wash, hand-painted lily pads and pink lilies, clear water-droplet gems",
+    "notes": "",
+    "photo": "images/set-03.jpg",
+    "alt": "Five long stiletto nails painted like a pond with pink water lilies and clear droplets"
+  },
+  {
+    "id": 2,
+    "name": "Fall Bangle Set",
+    "date": "2026-08-24",
+    "shape": "Long almond",
+    "length": "Long",
+    "colors": ["#d9a79a", "#7a3b14", "#f1ecdc", "#c9a24a"],
+    "products": "Nude base, cream polka-dot tips, tortoiseshell, gold chrome sculpted accent, gold beads and rhinestones",
+    "notes": "",
+    "photo": "images/set-01.jpg",
+    "alt": "Ten long almond nails with polka-dot tips, tortoiseshell, gold chrome and gold beads"
+  },
+  {
+    "id": 3,
+    "name": "Halloween Nails",
+    "date": "2026-10-31",
+    "shape": "Long almond",
+    "length": "Long",
+    "colors": ["#2a0a0c", "#8a1c14", "#c9c9cf", "#f5f1ee"],
+    "products": "Black-red gradient, silver line-work veins, silver chain accent on white, black 3D details",
+    "notes": "",
+    "photo": "images/set-02.jpg",
+    "alt": "Ten long dark red and black nails with silver vein patterns and silver chains"
+  }
+]
 
