@@ -24,3 +24,6 @@ Give customers a simple, good-looking way to browse my press-on nail designs onl
 ## Docs
 - [Eisenhower Matrix](docs/eisenhower-matrix.pdf)
 - [System Diagram](docs/system-diagram.png)
+
+## Video Walk Through Link
+- https://youtu.be/yVnsdcd1FE8
